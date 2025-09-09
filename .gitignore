@@ -1,0 +1,10 @@
+node_modules
+dist/
+yarn.lock
+wwwroot
+files/
+config*.js
+*.local.js
+.env
+firebase*.json
+.DS_Store
