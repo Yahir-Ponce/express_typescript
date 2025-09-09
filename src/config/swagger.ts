@@ -10,14 +10,7 @@ export const swaggerSpec = swaggerJSDoc({
         },
         server: [{url: 'http://localhost:3000'}],
         components: {
-            securitySchemes: {
-                bearerAuth: {           // 👈 nombre del esquema
-                type: "http",
-                scheme: "bearer",
-                bearerFormat: "JWT",
-                },
-            },
         },
     },
-    apis: ["./src/**/*.ts"]
+    apis: ["./src/config/docs.ts"]
 });
